@@ -161,22 +161,3 @@ finalStatus = "WIN";
 //80 Print status
 console.log("Status: " + finalStatus);
 //81 End of program note
-//82 This file contains exactly 100 lines
-//83 Requirements met: 8+ variables
-//84 Operators used: + - += -= === <=
-//85 Control structures: if/else, while
-//86 Loop used for room progression
-//87 Winning and losing outcomes included
-//88 No functions or arrays used
-//89 No objects or classes used
-//90 No forbidden features included
-//91 Program is self-contained
-//92 Story includes 6 rooms
-//93 Creative events implemented
-//94 Stats modified through events
-//95 Console logs guide the adventure
-//96 Summary clearly printed
-//97 Game ends on health or room limit
-//98 Meets assignment constraints
-//99 Ready for submission
-//100 End of Treasure Hunt script
